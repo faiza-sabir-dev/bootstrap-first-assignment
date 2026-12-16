@@ -1,0 +1,151 @@
+@media screen and (max-width:991px) {
+    .navbg {
+
+        padding: 22px 29px;
+
+    }
+
+    .nav-btn {
+
+        display: none !important;
+    }
+
+    .nav-link.active::after {
+        display: none;
+    }
+
+    .navbar-nav {
+        gap: 10px;
+    }
+
+    .mynavlinks {
+        margin-top: 15px;
+    }
+
+    header {
+        margin-top: 90px;
+    }
+
+    /* xxxxxxxxxxxxxxxxxxxxxxxx */
+    /* hero-section */
+section{
+    margin-top:72px;
+}
+.hero img{
+    top:36px;
+left:49%;
+}
+
+ .side-col-image{
+    display:none;
+}
+
+
+}
+
+
+
+
+/* xxxxxxxxxxxxxxxxxxxxxxxxxxx */
+
+@media screen and (max-width:767px) {
+    .navbg {
+        max-width: 90%;
+        margin: auto;
+
+
+
+    }
+}
+
+
+
+
+
+
+/* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx */
+
+@media screen and (max-width:575px) {
+    .nav-btn {
+
+        display: none !important;
+    }
+
+    .navbg {
+        max-width: 90%;
+        margin: auto;
+        padding: 13px 17px;
+
+
+    }
+
+    .nav-link.active::after {
+        display: none;
+    }
+
+    .navbar-nav {
+        gap: 10px;
+    }
+
+    .navlinks {
+        margin-top: 15px;
+    }
+
+    header {
+        margin-top: 44px;
+    }
+
+section{
+    margin-top:45px !important;
+}
+.hero{
+      /* max-width: 90%;
+        margin: auto; */
+}
+.hero h1{
+font-size: clamp(42px, 11vw, 69px);
+ font-weight:bold;
+}
+.hero-p{
+    max-width:315px;
+    font-size:clamp(8px, 11vw, 19px);
+    margin-top:31px;
+}
+.hero-btn{
+    padding:9.25px 5.25px 9.25px 28.75px;
+  color:var( --whiteColor)!important;
+  margin-top:40px;
+     background: var(--backgroundLinear); 
+     font-weight:bold;
+   
+}
+.hero-btn i{
+    font-size:16px;
+
+}
+.hero-btn span{ 
+ 
+    margin-right:13px;
+
+
+}
+.hero img{
+    top: 0.22em;     /* 15px ki jagah em lagayein */
+  left: 3.70em; 
+   width: 0.75em;
+}
+.hero-side-1{
+    margin-left:20px
+}
+.skill-h2{
+      font-size:44px;
+    margin-top:48px;
+     padding-left:12.02vw;
+}
+.last-circle{
+    display:none !important;
+}
+.skills-container{
+}
+
+}
