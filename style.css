@@ -176,22 +176,25 @@ z-index:2;
 
 /* about */
 
-.about-text {
-    color: white;
-    font-size: 64px;
-}
-
-.about-container-fluid {
-    padding-top: 72px;
-    padding-bottom: 295px;
-    height: 1071px;
+.main {
+    padding-block:clamp(31px, 6vw, 72px);
+ 
+    
     background-image: url('images/Vector2.png');
+    background-repeat:no-repeat;
+    padding-inline:clamp(35px,9.8vw ,118px);
+
 
 }
-.about-container{
-    padding-inline:124px;
+.parent{
+    background-color: white;
+    column-gap:clamp(35px,9.8vw ,118px);
+    margin-top:clamp(52px, 22vw, 274px);
+   
 }
-
+.main>h2{
+    font-size:clamp(21px, 5.5vw, 67px);
+}
 .about-img-1 {
     top: 243px;
 }
@@ -202,27 +205,47 @@ z-index:2;
 }
 
 .about-col-1 {
-    padding: 60px 40px;
+     padding-block:clamp(25px,5.8vw ,68px);
+     /* flex-basis:40px; */
+    flex:1 ;
+   
 }
 
 .center-box {
-    width: 324px;
-    height: 443px;
+    width: clamp(97px, 27vw, 324px);
+    height:clamp(133px, 36vw, 443px);
     border-radius:18%;
     background-color: blueviolet;
  
 
 }
-
-
-.about-row {
-    background-color: white;
+.center-box>img{
+    width:clamp(50px, 27vw, 324px)
+}
+.center-box p:nth-child(2){
+    font-size: clamp(19px, 5.3vw, 64px);
 }
 
-.about-container {
-    margin-top: 274px;
+.center-box p:nth-child(3){
+        font-size: clamp(10px, 3vw, 36px);
+
 }
 
+
+/* xxxxxxxxxxxxxxx */
+
+.inner>img{
+    width:clamp(35px,9.8vw ,118px);
+height:clamp(35px,9.8vw ,118px);
+
+}
+.inner p:nth-child(2){
+    font-size: clamp(19px, 5.3vw, 64px);
+}
+.inner p:nth-child(3){
+        font-size: clamp(10px, 3vw, 36px);
+
+}
 
 
 
